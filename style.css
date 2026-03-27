@@ -1,0 +1,101 @@
+body{
+    background: linear-gradient(34deg, rgb(37, 112, 224), hsl(314, 59%, 59%));
+    background-color: hsl(314, 59%, 59%);
+    background-size: cover;
+    background-attachment: fixed;
+      perspective: 1000px;
+}
+
+.navbar{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 60px;
+    background-color: hsla(316, 71%, 63%, 0.761);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    border-radius: 20px;
+    backdrop-filter: blur(10px);
+    position: fixed;
+    left: 1px;
+    right: 1px;
+    z-index: 1000;
+}
+
+.navbar h1{
+    color: #fff;
+    font-size: 24px;
+    font-weight: bold;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.image {
+    width: 300px;
+    height: 400px;
+    background: url('podcenta.png') center/cover no-repeat;
+   
+   margin: auto;
+
+    filter: brightness(0.8)
+            drop-shadow(0 0 5px #f700ffa7)
+            drop-shadow(0 0 15px rgb(255, 0, 162))
+            drop-shadow(0 0 30px rgb(255, 0, 247));
+
+    animation: glow 2s infinite alternate;
+    transition: all;
+}
+
+.image:hover {
+    animation: glow 1s infinite alternate;
+    width: 300px;
+height: 450px;
+    transform: rotate(10deg);
+    transition: all 0.5s ease  ;
+    z-index: 100;
+}
+
+@keyframes glow {
+    from {
+        filter: brightness(0.7)
+                drop-shadow(0 0 10px #ff00b3)
+                drop-shadow(0 0 20px #ff00ff);
+    }
+    to {
+        filter: brightness(1)
+                drop-shadow(0 0 20px hwb(285 0% 0%))
+                drop-shadow(0 0 40px #e600ff);
+    }
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+    
+}
+
+.container button {
+    padding: 10px 20px;
+    font-size: 16px;
+    color: #fff;
+    background-color: #ff00b3;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+,.container button:hover {
+    background-color: #e600ff;
+}
+.container button a {
+    color: #fff;
+    text-decoration: none;
+}
+
+.container button a:hover {
+    text-decoration: underline;
+}
+
+.container button a:active {
+    color: #ff00b3;
+}   
